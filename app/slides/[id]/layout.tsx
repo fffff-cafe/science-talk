@@ -12,6 +12,8 @@ const SlideLayout = ({ children }: { children: React.ReactNode }) => {
         height: "100vh",
         zIndex: 1000,
         background: "#fff",
+        // white theme default 42px
+        ["--r-main-font-size" as string]: "32px",
       }}
     >
       {children}
